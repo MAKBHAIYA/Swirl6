@@ -1,0 +1,19 @@
+img {
+    width: 200px;
+}
+
+body {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background: ivory;
+    color: rgb(27, 27, 27);
+}
+a:link {
+    color: greenyellow;
+}
+
+a:hover {
+    color: yellow;
+}
